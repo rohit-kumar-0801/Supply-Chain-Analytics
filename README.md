@@ -49,30 +49,35 @@ The project includes analysis of:
 Analysis Visuals
 
 ![Average Inventory](average_inventory.png)
+**Insight:** Inventory levels remain relatively consistent across all five product categories, indicating a balanced inventory distribution.
 
 ![Category Sales](category_sales.png)
+**Insight:** Total units sold are relatively similar across all five product categories, showing consistent sales distribution.
 
 ![Regional Revenue](regional_revenue.png)
+**Insight:** Revenue is distributed relatively evenly across the East, South, North, and West regions.
 
 ## 7. Key Findings & Insights
 
-- Analyzed inventory performance and identified opportunities for inventory optimization.
-- Evaluated regional revenue and business performance.
-- Examined category-wise sales trends.
-- Reviewed demand forecasting performance.
-- Identified areas for improving supply chain operations.
+- Identified consistent inventory levels across product categories.
+- Observed relatively balanced sales distribution across categories.
+- Evaluated revenue distribution across four geographical regions.
+- Reviewed demand forecasting performance to identify potential gaps.
+- Identified opportunities to improve inventory management and supply chain efficiency.
 
-## 8. Business Recommendations
+## 8. Business Recommendation
 
-- Improve demand forecasting accuracy.
-- Optimize inventory planning.
-- Strengthen regional performance.
-- Improve ordering decisions.
-- Monitor supply chain KPIs regularly.
+- Improve demand forecasting accuracy to support better planning.
+- Optimize inventory levels to reduce stock imbalances.
+- Strengthen regional performance through revenue analysis.
+- Improve ordering decisions using historical sales trends.
+- Monitor supply chain KPIs to track operational efficiency.
 
 ## 9. Project Outcomes
 
-Developed an interactive Power BI dashboard integrating supply chain and logistics analysis to support data-driven business decisions and operational improvements.
+- Developed an interactive Power BI dashboard for supply chain and logistics performance monitoring.
+- Generated business insights into inventory, sales, regional revenue, and demand forecasting.
+- Provided data-driven recommendations to support inventory optimization and operational improvements.
 
 ## 10. Project Deliverables
 
@@ -85,11 +90,13 @@ Developed an interactive Power BI dashboard integrating supply chain and logisti
 
 ## 11. Author
 
-Dadi Rohit Kumar
 
-MBA – Business Analytics
+**Dadi Rohit Kumar**
+
+MBA – Business Analytics |
 B.Sc – Computer Science & Statistics
 
-Areas of Interest: Business Analytics, Data Analytics, Business Intelligence and Data Visualization.
+**Areas of Interest:** Business Analytics, Data Analytics, Business Intelligence and Data Visualization.
 
-GitHub: https://github.com/rohit-kumar-0801
+**GitHub:** https://github.com/rohit-kumar-0801
+**LinkedIn:**https://www.linkedin.com/in/rohitkumar-dadi-64386a302/
